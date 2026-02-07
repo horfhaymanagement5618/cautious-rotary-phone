@@ -1,0 +1,250 @@
+/* CSS UNIVERSAL RESET */
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+}
+
+/* NAVIGATION BAR */
+.navbar{
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    min-height: 70px;
+}
+
+.navbar::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, #ff0000, #0095ff, transparent);
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    z-index: -1;
+    opacity: 0.1;
+}
+
+
+.navbar ul li {
+    float: left;
+    list-style: none;
+    margin: 0 30px;
+    font-size: 1.2rem;
+    font-family: "Capriola", sans-serif;
+}
+
+.navbar ul li a {
+    transition: all 0.5s;
+    position: relative;
+    top: 4px;
+    display: block;
+    padding: 10px 13px;
+    text-decoration: none;
+    color: white;
+}
+
+.navbar ul li a:hover {
+    background-color: white;
+    color: black;
+    border-radius: 50px;
+    font-size: 1.1rem;
+}
+
+/* MAIN BAR */
+#home{
+    text-align: center;
+}
+#home{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: url('bg.png') no-repeat center center/cover;
+    z-index: -2;
+    opacity: 60%;
+}
+
+#h2{
+    text-align: center;
+    font-family: 'Capriola', 'sans-serif';
+    font-size: 2rem;
+    margin-top: 130px;
+}
+/* HOUSE BAR */
+.cursor {
+    font-weight: 600;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    50%,
+    100% {
+        opacity: 1;
+    }
+
+    25%,
+    75% {
+        opacity: 0;
+    }
+}
+
+
+
+.hero-text {
+    font-family: 'Capriola', 'sans-serif';
+    font-size: 2rem;
+    text-align: center;
+    font-weight: 300;
+    color: white;
+    display: block;
+    margin-top: 40px;
+}
+
+.typed-text {
+    background: linear-gradient(90deg, #ff4d4d, #ff9f1c);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.para p{
+    text-align: center;
+    font-family: 'Ubuntu', 'sans-serif';
+    font-size: 1rem;
+    padding-left: 250px;
+    padding-right: 250px;
+}
+
+.hr1{
+    display: block;
+    margin-top: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+/* FAVOURITE PICS */
+.heading-text h2{
+    text-align: center;
+    font-family: 'Capriola', 'sans-serif';
+    font-size: 2rem;
+    display: block;
+    margin-top: 70px;
+}
+.heading-text p{
+    text-align: center;
+    font-family: 'Ubuntu', 'sans-serif';
+    font-size: 1rem;
+}
+
+/* GRID BAR */
+.pic{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem;
+    width: 90%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 70px;
+}
+
+.Farheen{
+    width: 100%;
+    height: 350px;
+}
+.Farheen img{
+    border-radius: 20px;
+    height: 350px;
+    width: 100%;
+    object-fit: cover;
+}
+
+#p1{
+    box-shadow: 5px 5px 10px red;
+    border-radius: 20px;
+}
+#p2{
+    box-shadow: 5px 5px 10px white;
+    border-radius: 20px;
+}
+#p3{
+    box-shadow: 5px 5px 10px pink;
+    border-radius: 20px;
+}
+#p4{
+    box-shadow: 5px 5px 10px gold;
+    border-radius: 20px;
+}
+
+.hr2{
+    display: block;
+    margin-top: 20px;
+}
+
+
+/* COMPLIMENTS BAR */
+.rows{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5rem;
+    width: 90%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 65px;
+}
+
+.box{
+    border-radius: 40px;
+    width: 100%;
+    height: 350px;
+}
+.box h2{
+    text-align: center;
+    font-family: 'Capriola', 'sans-serif';
+    font-size: 20px;
+}
+.box p{
+    text-align: justify;
+    padding: 10px;
+    font-family: 'Ubuntu', 'sans-serif';
+    font-size: 15px;
+}
+
+#box1{
+    border: 2px solid red;
+}
+#box1 h2{
+    text-decoration: underline red;
+}
+#box2{
+    border: 2px solid white;
+}
+#box2 h2{
+    text-decoration: underline white;
+}
+#box3{
+    border: 2px solid pink;
+}
+#box3 h2{
+    text-decoration: underline pink;
+}
+#box4{
+    border: 2px solid gold;
+}
+#box4 h2{
+    text-decoration: underline gold;
+}
+
+.ftr p{
+    background-color: gold;
+    color: black;
+    text-align: center;
+    font-size: 18px;
+    font-family: 'Ubuntu', 'sans-serif';
+}

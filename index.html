@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Diamond | Farheen Hamza</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&family=Bree+Serif&family=Capriola&family=Delius&family=Google+Sans+Code&family=Patrick+Hand&family=Playwrite+NZ+Basic:wght@100..400&family=Saira+Stencil+One&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap"
+    rel="stylesheet">
+    <link rel="icon" href="couple.png" type="image/png">
+
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" media="screen and (max-width: 1458px)" href="homephone.css">
+</head>
+
+<body>
+  <section class="navigation">
+    <div class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li> <a href="about.html">About</a></li>
+        <li> <a href="promise.html">Promise</a></li>
+        <li><a href="love.html">Love</a></li>
+      </ul>
+    </div>
+  </section>
+  <section class="main">
+    <div id="home">
+
+    </div>
+  </section>
+  <div id="h2">
+    <h2>Eid-Mubarik My Little Life</h2>
+  </div>
+  <section class="house">
+    <div id="home-box">
+      <h2 class="hero-text">
+        <span id="typed-text"></span>
+        <span class="cursor">|</span>
+      </h2>
+
+    </div>
+  </section>
+  <script id="script">
+    const texts = [
+      "This is For You My Cutu Happiness.",
+      "I Love You So Much.",
+      "The purpose of this Website is to Make you Happy."
+    ];
+
+    let index = 0;
+    let charIndex = 0;
+    const speed = 30;
+    const eraseSpeed = 15;
+    const delay = 1500;
+
+    const typedText = document.getElementById("typed-text");
+
+    function typeText() {
+      if (charIndex < texts[index].length) {
+        typedText.textContent += texts[index].charAt(charIndex);
+        charIndex++;
+        setTimeout(typeText, speed);
+      } else {
+        setTimeout(eraseText, delay);
+      }
+    }
+
+    function eraseText() {
+      if (charIndex > 0) {
+        typedText.textContent = texts[index].substring(0, charIndex - 1);
+        charIndex--;
+        setTimeout(eraseText, eraseSpeed);
+      } else {
+        index = (index + 1) % texts.length;
+        setTimeout(typeText, speed);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", typeText);
+  </script>
+
+  <section class="para">
+    <p>
+      First of all, please send me one of your pictures. Only then will you have the right to open this
+      website and read it! Because just seeing the Eid moon is not enough — to truly celebrate Eid, I need to
+      see my personal moon as well. If you don’t show it, then I won’t talk!
+      Alright, now let me tell you what I’ve written for you on this website. But reading this paragraph is
+      compulsory. If you like it, then go ahead and explore the website — if not, that’s completely okay.
+
+      Now I’m about to praise you. This is the second Eid-ul-Fitr of our life together. Allah has blessed us
+      by letting us spend a whole year together, and that too in a way that perfectly matched Eid. I hope and
+      pray that we celebrate many more Eids together like this.
+
+      You know, before you came into my life, I used to celebrate Eid just like any normal day, because there
+      was no one special. Only on the second day, when we used to visit Hanan and others or when they came to
+      our place, I felt some enjoyment — otherwise, the whole day passed just like that.
+
+      But after meeting you, I realized what Eid truly feels like and how it is meant to be celebrated. So
+      today is the second Eid of our life together. As you already know, last year I didn’t do anything
+      special for you on Eid — I only wished you.
+
+      But this Eid, I will give you this website, khussa, bangles, jhumkay, payal, and Eidi as well.
+      Now you can continue reading ahead — I’m leaving.</p>
+  </section>
+  <hr class="hr1">
+  <section class="text">
+    <div class="heading-text">
+      <h2>My Favourite Pics</h2>
+      <p>These are the pictures of you that I love the most. They are not random at all — I truly like them, and
+        they are very special to me.</p>
+    </div>
+  </section>
+  <section class="img">
+    <div class="pic">
+      <div class="Farheen" id="p1">
+        <img src="5.png" alt="">
+      </div>
+      <div class="Farheen" id="p2">
+        <img src="2.png" alt="">
+      </div>
+      <div class="Farheen" id="p3">
+        <img src="3.png" alt="">
+      </div>
+      <div class="Farheen" id="p4">
+        <img src="4.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <hr class="h2">
+
+  <section class="fourboxes">
+    <div class="rows">
+      <div class="box" id="box1">
+        <h2>Image 1</h2>
+        <p>Looking at this picture, I remember that maybe you were going to one of your cousin’s wedding events
+          at that time. Anyway, leave that aside. You looked incredibly beautiful back then — so beautiful
+          that I didn’t have the words to describe it at that moment, and honestly, I still don’t have them
+          now. Natural beauty feels like it was defined after seeing you. I truly can’t put you into words.
+          Why are you too pretty hot? How can someone be this amazing?</p>
+      </div>
+      <div class="box" id="box2">
+        <h2>Image 2</h2>
+        <p>Even now, looking at this image makes me feel something, because of how adorable you looked. I’ve
+          never seen a moment when you didn’t look beautiful to me. You are the only girl in the world who
+          looks cute to me no matter what she’s doing. When I see you, only one thought comes to my mind: the
+          girl who could make the whole world fall in love is mine—yet no one even knows she’s mine. I didn’t
+          even believe it myself at first, but honestly… How can someone be this amazing?</p>
+      </div>
+      <div class="box" id="box3">
+        <h2>Image 3</h2>
+        <p>Have you ever seen a rose holding another rose? Probably not—but here I am, sitting at home, seeing
+          it. I mean, just look at you. You’re so beautiful that even if you gave just one percent of your
+          beauty to someone else, they’d become the second most beautiful girl in the world. And you’d still
+          be on top—because the rest of that infinite beauty belongs only to you. So in the end, the question
+          remains the same: how can someone be this amazing?</p>
+      </div>
+      <div class="box" id="box4">
+        <h2>Image 4</h2>
+        <p>First, your skin is white, then your outfit is white, even your iPhone is white—and the background
+          design is white too. Honestly, how can you look this stunning? Wherever you go, the place feels like
+          it comes to life. And even if I imagine you standing in front of something completely plain, after
+          you leave, that place would still look beautiful to me—just because you were there. Why is it like
+          this? And the question still remains the same: how can someone be this amazing?</p>
+      </div>
+    </div>
+  </section>
+
+  <div id="lockScreen">
+    <div class="lock-box">
+      <h2>🔒 Private Page</h2>
+      <p>Please Enter Your Password 💗</p>
+
+      <input type="password" id="passInput" placeholder="Enter Password">
+      <button onclick="checkPass()">Unlock</button>
+
+      <div class="error" id="errorMsg"></div>
+      <div class="attempts" id="attemptsText"></div>
+    </div>
+  </div>
+
+
+
+  <script>
+    const correctPass = "0105"; // 🔑 password
+    const maxAttempts = 3;
+    const blockHours = 24;
+
+    const attemptsKey = "attempts_left";
+    const blockKey = "blocked_until";
+
+    const lockScreen = document.getElementById("lockScreen");
+    const errorMsg = document.getElementById("errorMsg");
+    const attemptsText = document.getElementById("attemptsText");
+
+    const now = Date.now();
+
+    // Block check
+    const blockedUntil = localStorage.getItem(blockKey);
+    if (blockedUntil && now < blockedUntil) {
+      lockScreen.innerHTML = `
+      <div class="lock-box">
+        <h2>⛔ Blocked</h2>
+        <p>24 ghantay baad dobara try karein 💔</p>
+      </div>
+    `;
+    }
+
+    let attemptsLeft = localStorage.getItem(attemptsKey);
+    if (attemptsLeft === null) attemptsLeft = maxAttempts;
+    attemptsText.innerText = `Attempts left: ${attemptsLeft}`;
+
+    function checkPass() {
+      const userPass = document.getElementById("passInput").value;
+
+      if (userPass !== correctPass) {
+        attemptsLeft--;
+
+        if (attemptsLeft <= 0) {
+          const blockTime = now + blockHours * 60 * 60 * 1000;
+          localStorage.setItem(blockKey, blockTime);
+          localStorage.removeItem(attemptsKey);
+
+          lockScreen.innerHTML = `
+          <div class="lock-box">
+            <h2>🚫 Too Many Attempts</h2>
+            <p>You are blocked for 24 hours 💔</p>
+          </div>
+        `;
+        } else {
+          localStorage.setItem(attemptsKey, attemptsLeft);
+          errorMsg.innerText = "❌ Wrong password";
+          attemptsText.innerText = `Attempts left: ${attemptsLeft}`;
+        }
+      } else {
+        localStorage.removeItem(attemptsKey);
+        localStorage.removeItem(blockKey);
+        lockScreen.style.display = "none";
+      }
+    }
+  </script>
+
+
+
+  <footer class="ftr">
+    <p> &copy; This Website is For My Cutu Little Baby</p>
+  </footer>
+
+</body>
+
+<style>
+  #lockScreen {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  .lock-box {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    padding: 40px 35px;
+    border-radius: 22px;
+    width: 320px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+  }
+
+  .lock-box h2 {
+    margin-bottom: 10px;
+    font-size: 1.6rem;
+  }
+
+  .lock-box p {
+    font-size: 0.9rem;
+    opacity: 0.85;
+    margin-bottom: 20px;
+  }
+
+  .lock-box input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 14px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  .lock-box button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 14px;
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .lock-box button:hover {
+    background: #ff2e55;
+  }
+
+  .attempts {
+    margin-top: 12px;
+    font-size: 0.8rem;
+    opacity: 0.8;
+  }
+
+  .error {
+    color: #ff9aa2;
+    font-size: 0.85rem;
+    margin-top: 8px;
+  }
+</style>
+
+</html>

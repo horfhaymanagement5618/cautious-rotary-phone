@@ -1,0 +1,352 @@
+/* CSS RESET */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* NAVIGATION BAR */
+.navbar ul li {
+    display: block;
+    margin: 0 10px;
+    font-size: 1rem;
+}
+
+.navbar ul li a {
+    display: block;
+    padding: 10px 13px;
+}
+
+.h2 {
+    font-size: 1.8rem;
+    margin-top: 150px;
+}
+
+.para {
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.text h2 {
+    font-size: 1.5rem;
+    font-family: 'Capriola', 'sans-serif';
+}
+
+
+.list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    position: relative;
+}
+
+.Farheen {
+    display: block;
+    margin: auto;
+    border: 2px solid red;
+    border-radius: 20px;
+    height: 300px;
+    width: 300px;
+    margin-top: 75px;
+}
+
+.Farheen p {
+    text-align: justify;
+    font-family: 'Ubuntu', 'sans-serif';
+    font-size: 0.90rem;
+    padding: 10px;
+}
+
+
+@media (max-width: 1007px) {
+
+    .hr1 {
+        margin-top: 100px;
+        margin-left: 100px;
+        margin-right: 100px;
+    }
+
+
+    .list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        position: relative;
+    }
+
+    .Farheen {
+        display: block;
+        margin: auto;
+        border: 2px solid red;
+        border-radius: 20px;
+        height: 300px;
+        width: 300px;
+        margin-top: 75px;
+    }
+
+    .Farheen p {
+        text-align: justify;
+        font-family: 'Ubuntu', 'sans-serif';
+        font-size: 0.90rem;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 676px) {
+
+    .hr1 {
+        margin-top: 70px;
+        margin-left: 100px;
+        margin-right: 100px;
+    }
+
+
+    .list {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 2rem;
+        position: relative;
+    }
+
+    .Farheen {
+        display: block;
+        margin: auto;
+        border: 2px solid red;
+        border-radius: 20px;
+        height: 200px;
+        width: 600px;
+        margin-top: 75px;
+    }
+
+    .Farheen p {
+        text-align: justify;
+        font-family: 'Ubuntu', 'sans-serif';
+        font-size: 0.90rem;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 631px) {
+
+
+    .h2 {
+        font-size: 1.3.3rem;
+        margin-top: 30px;
+    }
+
+
+    .hr1 {
+        margin-top: 70px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .para {
+        font-size: 0.70rem;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .text h2 {
+        font-size: 1.2rem;
+        margin-top: 70px;
+    }
+
+
+
+    .list {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 2rem;
+        position: relative;
+    }
+
+    .Farheen {
+        display: block;
+        margin: auto;
+        border: 2px solid red;
+        border-radius: 20px;
+        height: 250px;
+        width: 500px;
+        margin-top: 75px;
+    }
+
+    .Farheen p {
+        text-align: justify;
+        font-family: 'Ubuntu', 'sans-serif';
+        font-size: 0.90rem;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 522px) {
+
+    .h2 {
+        font-size: 1.3.3rem;
+        margin-top: 30px;
+    }
+
+
+    .hr1 {
+        margin-top: 70px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .para {
+        font-size: 0.70rem;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .text h2 {
+        font-size: 1.2rem;
+        margin-top: 70px;
+    }
+
+
+
+    .list {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 2rem;
+        position: relative;
+    }
+
+    .Farheen {
+        display: block;
+        margin: auto;
+        border: 2px solid red;
+        border-radius: 20px;
+        height: 250px;
+        width: 400px;
+        margin-top: 75px;
+    }
+
+    .Farheen p {
+        text-align: justify;
+        font-family: 'Ubuntu', 'sans-serif';
+        font-size: 0.90rem;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 422px) {
+
+
+    .h2 {
+        font-size: 1.3.3rem;
+        margin-top: 30px;
+    }
+
+
+    .hr1 {
+        margin-top: 70px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .para {
+        font-size: 0.70rem;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .text h2 {
+        font-size: 1.2rem;
+        margin-top: 70px;
+    }
+
+    .list {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 1rem;
+        position: relative;
+    }
+
+    .Farheen {
+        display: block;
+        margin: auto;
+        border: 2px solid red;
+        border-radius: 20px;
+        height: 300px;
+        width: 300px;
+        margin-top: 75px;
+    }
+
+    .Farheen p {
+        text-align: justify;
+        font-family: 'Ubuntu', 'sans-serif';
+        font-size: 0.90rem;
+        padding: 10px;
+    }
+}
+
+
+
+@media (max-width: 473px) {
+    .navbar ul li {
+        display: block;
+        margin: 0 8px;
+        font-size: 1rem;
+    }
+
+    .navbar ul li a {
+        display: block;
+        padding: 1px 13px;
+    }
+}
+
+@media (max-width: 445px) {
+    .navbar ul li {
+        display: block;
+        margin: 0 8px;
+        font-size: 1rem;
+    }
+
+    .navbar ul li a {
+        display: block;
+        padding: 1px 11px;
+    }
+}
+
+@media (max-width: 426px) {
+    .navbar ul li {
+        display: block;
+        margin: 0 8px;
+        font-size: 1rem;
+    }
+
+    .navbar ul li a {
+        display: block;
+        padding: 1px 9px;
+    }
+}
+
+@media (max-width: 394px) {
+    .navbar ul li {
+        display: block;
+        margin: 0 8px;
+        font-size: 1rem;
+    }
+
+    .navbar ul li a {
+        display: block;
+        padding: 1px 4px;
+    }
+}
+
+@media (max-width: 355px) {
+    .navbar ul li {
+        display: block;
+        margin: 0 8px;
+        font-size: 1rem;
+    }
+
+    .navbar ul li a {
+        display: block;
+        padding: 1px 1px;
+    }
+}
